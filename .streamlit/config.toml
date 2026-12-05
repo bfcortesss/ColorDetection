@@ -1,0 +1,11 @@
+[server]
+maxUploadSize = 8
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#39786A"
+
+[client]
+toolbarMode = "viewer"

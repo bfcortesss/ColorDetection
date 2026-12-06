@@ -14,15 +14,4 @@ The palette covers the whole image, including its background. It does not isolat
 
 ## Run locally
 
-With Python 3.12:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate       # macOS or Linux
-python -m pip install -r requirements.txt
-python -m streamlit run streamlit_app.py
-```
-
-Run the tests with `python -m unittest discover -s tests -v`.
-
-To publish the demo, use [Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app) and select `streamlit_app.py` as the entry point.
+[Visit streamlit WebApp](https://colordetction.streamlit.app)

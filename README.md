@@ -14,4 +14,4 @@ The palette covers the whole image, including its background. It does not isolat
 
 ## Run locally
 
-[Visit streamlit WebApp](https://colordetction.streamlit.app)
+[Visit Streamlit WebApp](https://colordetction.streamlit.app)
